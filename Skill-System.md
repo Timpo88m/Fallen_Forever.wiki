@@ -15,3 +15,5 @@ As you spend time fighting on-foot with firearms, you increase your firearm's ra
 As you spend time trading, you increase your profit margins per trade.
 
 As you successfully survive on-foot fights, you increase your available health pool.
+
+Many skillsets will also have unlockable abilities; as an example, as you spend time repairing, not only do you improve repair rate, but you might unlock the ability to construct small defensive turrets. 
