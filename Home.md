@@ -20,3 +20,13 @@ The Fallen Universe is one of endless wars. The beginning of the Fallen IP is a 
 Fallen: Forever takes place hundreds of years following the initial on-earth conflict between the two major factions; however, there is again rising hostility between both sides, and territorial disputes fueled by increasing pressure from expanding pirate factions may push both factions to war again. In Fallen: Forever, you start your adventure with an aging ship, one of the first capable of FTL travel, very weakly armed, and capable of carrying only small loads of cargo; where you go from there is up to you.
 
 As a general guide, gameplay will be primarily focused on the following: Mining, Trading, Piracy, Bounty Hunting, Faction Warfare, and Exploration.
+
+## Phases of Development
+
+* [Phase 1](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase1) Physics and Object POC
+* [Phase 2](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase2) System and Ships POC
+* [Phase 3](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase3) Multiple Systems POC
+* [Phase 4](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase4) Mining and Weapons POC
+* [Phase 5](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase5) NPC and Economy POC
+* [Phase 6](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase6) Faction POC
+* [Phase 7](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase7) Building a Galaxy
