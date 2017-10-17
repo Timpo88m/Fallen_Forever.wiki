@@ -25,7 +25,7 @@ As a general guide, gameplay will be primarily focused on the following: Mining,
 
 * [Phase 1](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase1) Physics and Object POC
 * [Phase 2](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase2) Interaction and Ships POC
-* [Phase 3](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase3) Multiple Systems POC
+* [Phase 3](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase3) Multiple Systems and Travel POC
 * [Phase 4](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase4) Mining and Weapons POC
 * [Phase 5](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase5) NPC and Economy POC
 * [Phase 6](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase6) Faction POC
