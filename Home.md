@@ -4,14 +4,14 @@
 Fallen: Forever (Working Title) is a 2D, top-down, rpg, and space sim. The general concept being that it is a Spiritual Successor to the Elite and Wing Commander, with ship and asset ownership while playing as an individual. The core gameplay mechanics are broken down below.
 
 * [Ships](https://github.com/Timpo88m/Fallen_Forever/wiki/Ships)
-* RPG skill system.
-* Needs system.
-* Faction system.
-* Asset ownership.
-* Basic crew controls.
-* Economy simulation.
-* Mining system.
-* Piracy.
+* [RPG skill system](https://github.com/Timpo88m/Fallen_Forever/wiki/Skill-System)
+* [Needs system](https://github.com/Timpo88m/Fallen_Forever/wiki/Needs-System)
+* [Faction system](https://github.com/Timpo88m/Fallen_Forever/wiki/Faction-System)
+* [Asset ownership](https://github.com/Timpo88m/Fallen_Forever/wiki/Asset-Ownership)
+* [Basic crew controls](https://github.com/Timpo88m/Fallen_Forever/wiki/Crew)
+* [Economy simulation](https://github.com/Timpo88m/Fallen_Forever/wiki/Economy)
+* [Mining system](https://github.com/Timpo88m/Fallen_Forever/wiki/Mining-System)
+* [Piracy](https://github.com/Timpo88m/Fallen_Forever/wiki/Piracy)
 
 See each page for details on each system.
 
