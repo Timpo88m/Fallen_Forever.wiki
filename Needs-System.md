@@ -2,10 +2,10 @@
 
 This is the system that will drive NPC activity and consists of four major components:
 
-* Sustenance: Food and Drink
-* Sleep
-* Faction Needs
-* Entertainment
+* [Sustenance](https://github.com/Timpo88m/Fallen_Forever/wiki/Sustenance): Food and Drink
+* [Sleep](https://github.com/Timpo88m/Fallen_Forever/wiki/Sleep)
+* [Faction Needs](https://github.com/Timpo88m/Fallen_Forever/wiki/Faction-Needs)
+* [Entertainment](https://github.com/Timpo88m/Fallen_Forever/wiki/Entertainment)
 
 All needs will be weighted, and the highest weighted need will always be what the NPC pursues.
 
