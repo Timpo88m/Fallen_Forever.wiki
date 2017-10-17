@@ -3,7 +3,7 @@
 
 Fallen: Forever (Working Title) is a 2D, top-down, rpg, and space sim. The general concept being that it is a Spiritual Successor to the Elite and Wing Commander, with ship and asset ownership while playing as an individual. The core gameplay mechanics are broken down below.
 
-* Ships.
+* <Ships>
 * RPG skill system.
 * Needs system.
 * Faction system.
