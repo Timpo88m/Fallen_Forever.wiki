@@ -2,7 +2,23 @@
 
 The skill system will allow for users to, through playing the game, advance certain skillsets that will apply modifiers to their activities.
 
-Examples:
+## Skills
+* Mining
+* Repair
+* Athletics
+* Firearms
+* Agility
+* Entertainment
+* Chef
+* Melee
+* Medicine
+* Pilot
+* Class Pilot
+* Trading
+* Smuggling
+* Faction Ranks
+
+## Examples
 
 As you spend time mining, you level up your mining skill, granting improved returns when making all mining activities.
 
