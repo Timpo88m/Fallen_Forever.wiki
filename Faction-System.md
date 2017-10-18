@@ -1,1 +1,10 @@
 # Faction System
+
+## ESDF (Earth Space Defense Force)
+A reincarnate of one of the two surviving factions from the original Fallen IP. This faction is fanatical about preserving the traditional democratic "Earth" way of life, the Sol system, and surrounding systems.
+
+## CIS (Coalition of Independent Planets)
+A reincarnate of one of the two surviving factions from the original Fallen IP. When the ESDF began exerting itself into the frontier, many fractured states formed together in defense of their frontier worlds which were already occupied and mostly self ruled. Despite a common belief in "freedom" the frontier worlds are tightly ruled by the elite rich, who are not quick to forfeit their wealth and power. The rich continue to hold most of their wealth by funding fleets to both defend their territory and move goods between worlds. Wealth is fairly easy to generate, as resources are plenty, and their military and logistical capabilities are significant enough to protect any endeavors they pursue in their own territory.
+
+## Pirate factions
+Pirate factions arose mostly from disbanded fleets of CIS and ESDF origin, and that continues to be their main source of bodies and ships. When the main powers stand down their forces, it is usually cheaper to simply dock up the ships and fire the crews, since crews don't like to leave the frontlines, and are not quick to lose their income, some ships will turn tail and join up with pirates. Pirate factions tend to harass trade lanes briefly and retreat to unclaimed space. They do have neutral intermediaries that handle trading their goods to and from ESDF and CIS space, but remain hostile themselves to both major factions, and sometimes even each other. Occasionally Pirate Factions will harass planets or stations directly, and tax their local populations until a fleet arrives to chase them off or kill them.
