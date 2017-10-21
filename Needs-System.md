@@ -1,6 +1,6 @@
 # Needs System
 
-This is the system that will drive NPC activity and consists of four major components:
+This is the system that will drive NPC and player activity and consists of four major components:
 
 * [Sustenance](https://github.com/Timpo88m/Fallen_Forever/wiki/Sustenance): Food and Drink
 * [Sleep](https://github.com/Timpo88m/Fallen_Forever/wiki/Sleep)
@@ -9,10 +9,7 @@ This is the system that will drive NPC activity and consists of four major compo
 
 All needs will be weighted, and the highest weighted need will always be what the NPC pursues.
 
-Sustenance will always be the highest driving factor. Hunger and Thirst will be the highest weighted.
-Sleep will follow sustenance.
-Following sleep, faction needs becomes a priority.
-Finally, if all other needs are filled at least to a level below the misery/happiness stat's weight, entertainment is pursued to decrease misery (or increase happiness, if you want to think about it that way)
+Player stats will decrease much faster and increase much slower than NPCs, giving players much more time to do what they please than NPCs; however, players will suffer negative effects as they let their needs increase. 
 
 To put into perspective with weighting.
 
