@@ -30,3 +30,7 @@ As a general guide, gameplay will be primarily focused on the following: Mining,
 * [Phase 5](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase5) NPC and Economy POC
 * [Phase 6](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase6) Faction POC
 * [Phase 7](https://github.com/Timpo88m/Fallen_Forever/wiki/Phase7) Building a Galaxy
+
+## Misc
+
+[Code Hierarchy](https://github.com/Timpo88m/Fallen_Forever/wiki/Code-Hierarchy)
