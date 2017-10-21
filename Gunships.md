@@ -7,3 +7,5 @@ Gunships all have interiors, limited living quarters, and a small amount of larg
 Gunships are more expensive than fighters, and often considered an asset to businesses or factions, so will generally not be seen flying alone. Gunships are very powerful, but not a real threat to destroyers or carriers unless en masse.
 
 Gunships have exceptional range because they are designed for long deployments, but do not travel as fast as many other ships because of their focus on offensive capabilities, defensive capabilities, and long distance. They do not make good for intercepting small fleets, but can catch up to fleets with very large ships.
+
+The Gunships Class Skill tree grants the ability to immediately repair all components by a certain amount once per hour.
