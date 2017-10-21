@@ -24,5 +24,5 @@ Ships will contain variations of:
 
 * [Ship Furniture](https://github.com/Timpo88m/Fallen_Forever/wiki/Ship-Furniture)
 * [Ship Weapons](https://github.com/Timpo88m/Fallen_Forever/wiki/Ship-Weapons)
-* [Ship Walls](https://github.com/Timpo88m/Fallen_Forever/wiki/Shi-Walls)
+* [Ship Walls](https://github.com/Timpo88m/Fallen_Forever/wiki/Ship-Walls)
 * [Ship Logistics](https://github.com/Timpo88m/Fallen_Forever/wiki/Ship-Logistics)
