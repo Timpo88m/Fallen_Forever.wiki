@@ -9,6 +9,4 @@ This is the system that will drive NPC and player activity and consists of four 
 
 All needs will be weighted, and the highest weighted need will always be what the NPC pursues.
 
-Player stats will decrease much faster and increase much slower than NPCs, giving players much more time to do what they please than NPCs; however, players will suffer negative effects as they let their needs increase. 
-
-Faction Needs is by far the most complex, as it will consist of several categories, and will be dictated most by the background simulations like the economy simulation, and the faction controller. 
+Player stats will decrease much faster and increase much slower than NPCs, giving players much more time to do what they please than NPCs; however, players will suffer negative effects as they let their needs increase.
