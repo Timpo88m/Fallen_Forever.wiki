@@ -9,3 +9,5 @@ They are employed usually by factions or businesses to defend areas because of t
 They have cargo capacities similar to smaller non-combat ships; and while they can participate in trade, the crew is a considerable expense and most trade routes will not be profitable on their own for destroyers when accounting for crew costs. Their primary profitability comes from their combat prowess and can take down quite large targets one on one.
 
 They are a favorite of pirates because of their versatility and strength.
+
+The Destroyers Class Skill tree grants the ability to once per hour expand their shield and create an invulnerability field to all ships in a certain radius.
