@@ -8,4 +8,4 @@ Fighters are very cheap, and fairly durable, and while they won't make good trad
 
 Some small fighters do not have an interior, and only have a cockpit, these are the cheapest fighters, and the most effective at their role, but lack the resources required to sustain long trips, so generally serve best when acting from a larger ship or in a local area around a station or planet.
 
-The Fighter Class Skill tree grants the ability to overcharge weapons briefly, giving them more damage and firing speed.
+The Fighter Class Skill tree grants the ability to once per hour overcharge weapons briefly, giving them more damage and firing speed.
