@@ -34,6 +34,3 @@ As a general guide, gameplay will be primarily focused on the following: Mining,
 ## Misc
 
 # [Suggestions](https://github.com/Timpo88m/Fallen_Forever/wiki/Suggestions)
-
-
-[Code Hierarchy](https://github.com/Timpo88m/Fallen_Forever/wiki/Code-Hierarchy)
