@@ -3,7 +3,7 @@
 ## ESDF (Earth Space Defense Force)
 A reincarnate of one of the two surviving factions from the original Fallen IP. This faction is fanatical about preserving the traditional democratic "Earth" way of life, the Sol system, and surrounding systems. Primarily a republic, the ESDF well represents the wants and needs of most of its people, but is well known to be quite restrictive, and socioeconomic mobility is very low, meaning much of your status comes from the family you were born into. Military service in the ESDF is a quick way to move up the social ladder, and length of service greatly impacts your likelyhood to succeed in the civilian world, but it is generally looked down on in the highest rungs of society unless your military career is especially decorated.
 
-## CIS (Coalition of Independent Planets)
+## CIS (Coalition of Independent Systems)
 A reincarnate of one of the two surviving factions from the original Fallen IP. When the ESDF began exerting itself into the frontier, many fractured states formed together in defense of their frontier worlds which were already occupied and mostly self ruled. Despite a common belief in "freedom" the frontier worlds are tightly ruled by the elite rich, who are not quick to forfeit their wealth and power. The rich continue to hold most of their wealth by funding fleets to both defend their territory and move goods between worlds. Wealth is fairly easy to generate, as resources are plenty, and their military and logistical capabilities are significant enough to protect any endeavors they pursue in their own territory.
 
 ## Pirate factions
