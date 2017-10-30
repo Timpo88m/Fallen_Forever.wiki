@@ -1,5 +1,7 @@
 # Suggestions
 
+[User Timpo88m](https://github.com/Timpo88m) Is responsible for updating this page with suggestions made outside of GitHub from other contributors. Otherwise, feel free to edit the page, but keep everything that already exists in place.
+
 Format suggestions below with a h2 header for the title of the suggestion as well as brief description of the suggestion, and the date of suggestion. Example follows:
 
 ## Example suggestion
